@@ -3,101 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mare Nostrum Studios - Gizlilik Politikası & Kullanım Şartları</title>
+    <title>Mare Nostrum Studios - Privacy Policy & Terms of Use</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #2c3e50; background-color: #f8f9fa; }
         header { background: #ffffff; border-bottom: 1px solid #e9ecef; text-align: center; padding: 25px 20px; }
-        .logo-title { font-size: 24px; font-weight: 700; color: #1a252f; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 15px; }
-        nav a { color: #555; text-decoration: none; margin: 0 15px; font-weight: 600; font-size: 15px; transition: color 0.2s; }
-        nav a:hover { color: #d9534f; }
+        .logo-title { font-size: 24px; font-weight: 700; color: #1a252f; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
+        .lang-switch { margin-top: 10px; }
+        .lang-btn { background: #e2e8f0; color: #334155; border: none; padding: 8px 16px; margin: 0 5px; font-weight: 600; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
+        .lang-btn.active { background: #0f172a; color: #ffffff; }
         .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
         .card { background: #ffffff; padding: 40px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 40px; }
-        h1 { font-size: 28px; color: #1a252f; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        h1 { font-size: 26px; color: #1a252f; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
         .date { font-size: 13px; color: #7f8c8d; margin-bottom: 25px; display: block; font-weight: 600; }
         h2 { font-size: 18px; color: #2c3e50; margin-top: 25px; margin-bottom: 10px; }
         p, li { font-size: 15px; color: #4a5568; margin-bottom: 12px; }
         ul { padding-left: 20px; margin-bottom: 15px; }
         a { color: #d9534f; text-decoration: none; }
-        a:hover { text-underline-offset: 3px; text-decoration: underline; }
+        a:hover { text-decoration: underline; }
         footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 30px 20px; font-size: 14px; margin-top: 60px; }
-        footer a { color: #cbd5e1; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
     </style>
 </head>
 <body>
 
     <header>
         <div class="logo-title">Mare Nostrum Studios</div>
-        <nav>
-            <a href="#gizlilik">Gizlilik Politikası</a>
-            <a href="#kullanim-sartlari">Kullanım Şartları</a>
-        </nav>
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="setLang('tr', event)">🇹🇷 Türkçe</button>
+            <button class="lang-btn" onclick="setLang('en', event)">🇺🇸 English</button>
+        </div>
     </header>
 
     <div class="container">
         
-        <!-- GİZLİLİK POLİTİKASI -->
-        <section id="gizlilik" class="card">
-            <h1>GİZLİLİK POLİTİKASI</h1>
-            <span class="date">Son Güncelleme: 5 Eylül 2025</span>
+        <!-- TÜRKÇE İÇERİK -->
+        <div id="content-tr" class="lang-content active">
+            <section id="gizlilik-tr" class="card">
+                <h1>GİZLİLİK POLİTİKASI</h1>
+                <span class="date">Son Güncelleme: 5 Eylül 2025</span>
 
-            <p>Mare Nostrum Studios olarak gizliliğinize saygı duyuyor ve verilerinizi korumaya büyük önem veriyoruz. Bu Gizlilik Politikası, mobil oyunlarımızı ve hizmetlerimizi kullandığınızda hangi bilgileri topladığımızı, bu bilgileri neden ve nasıl kullandığımızı ve haklarınızın neler olduğunu açıklamaktadır.</p>
+                <p>Mare Nostrum Studios olarak gizliliğinize saygı duyuyor ve verilerinizi korumaya büyük önem veriyoruz. Bu Gizlilik Politikası, mobil oyunlarımızı ve hizmetlerimizi kullandığınızda hangi bilgileri topladığımızı, bu bilgileri neden ve nasıl kullandığımızı ve haklarınızın neler olduğunu açıklamaktadır.</p>
 
-            <h2>1. Topladığımız Bilgiler</h2>
-            <p>Hizmetlerimizi kullandığınızda iki tür bilgi toplayabiliriz:</p>
-            <p><strong>a) Sizin Doğrudan Sağlamadığınız Teknik Bilgiler (Otomatik Toplanan Veriler):</strong><br>
-            Oyunlarımızı daha iyi hale getirmek için, kişisel kimliğinizi doğrudan belli etmeyen, tamamen anonim teknik ve kullanım verileri toplarız. Bunlar şunları içerebilir:</p>
-            <ul>
-                <li><strong>Cihaz ve Kullanım Verileri:</strong> Cihaz modeliniz, işletim sistemi versiyonunuz, oynanış süreniz, ulaştığınız seviyeler, oyun içi ilerlemeniz ve çökme raporları.</li>
-                <li><strong>Reklam Tanımlayıcısı:</strong> Cihazınızın reklam tanımlayıcısı. Bu, size daha ilgili reklamlar sunmamıza yardımcı olur.</li>
-            </ul>
+                <h2>1. Topladığımız Bilgiler</h2>
+                <p>Hizmetlerimizi kullandığınızda iki tür bilgi toplayabiliriz:</p>
+                <p><strong>a) Sizin Doğrudan Sağlamadığınız Teknik Bilgiler (Otomatik Toplanan Veriler):</strong><br>
+                Oyunlarımızı daha iyi hale getirmek için, kişisel kimliğinizi doğrudan belli etmeyen, tamamen anonim teknik ve kullanım verileri toplarız. Bunlar şunları içerebilir:</p>
+                <ul>
+                    <li><strong>Cihaz ve Kullanım Verileri:</strong> Cihaz modeliniz, işletim sistemi versiyonunuz, oynanış süreniz, ulaştığınız seviyeler, oyun içi ilerlemeniz ve çökme raporları.</li>
+                    <li><strong>Reklam Tanımlayıcısı:</strong> Cihazınızın reklam tanımlayıcısı. Bu, size daha ilgili reklamlar sunmamıza yardımcı olur.</li>
+                </ul>
 
-            <p><strong>b) Bize Doğrudan Sağladığınız Bilgiler:</strong><br>
-            Bizimle <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a> adresi üzerinden iletişime geçtiğinizde, size yardımcı olabilmemiz için e-posta adresiniz ve bize sağladığınız diğer bilgileri saklayabiliriz.</p>
+                <p><strong>b) Bize Doğrudan Sağladığınız Bilgiler:</strong><br>
+                Bizimle <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a> adresi üzerinden iletişime geçtiğinizde, size yardımcı olabilmemiz için e-posta adresiniz ve bize sağladığınız diğer bilgileri saklayabiliriz.</p>
 
-            <h2>2. Bilgileri Nasıl ve Neden Kullanıyoruz?</h2>
-            <p>Topladığımız bilgileri aşağıdaki amaçlar için kullanırız:</p>
-            <ul>
-                <li><strong>Hizmetlerimizi Sağlamak ve Geliştirmek İçin:</strong> Oyunlarımızdaki hataları düzeltmek, oyun dengesini sağlamak ve oyuncu deneyimini iyileştirmek.</li>
-                <li><strong>Destek Sağlamak İçin:</strong> Sorularınıza ve taleplerinize yanıt vermek.</li>
-                <li><strong>Analiz İçin:</strong> Oyuncularımızın oyunlarımızı nasıl kullandığını anlayarak gelecekteki projelerimiz için daha iyi kararlar almak.</li>
-            </ul>
+                <h2>2. Bilgileri Nasıl ve Neden Kullanıyoruz?</h2>
+                <p>Topladığımız bilgileri aşağıdaki amaçlar için kullanırız:</p>
+                <ul>
+                    <li><strong>Hizmetlerimizi Sağlamak ve Geliştirmek İçin:</strong> Oyunlarımızdaki hataları düzeltmek, oyun dengesini sağlamak ve oyuncu deneyimini iyileştirmek.</li>
+                    <li><strong>Destek Sağlamak İçin:</strong> Sorularınıza ve taleplerinize yanıt vermek.</li>
+                    <li><strong>Analiz İçin:</strong> Oyuncularımızın oyunlarımızı nasıl kullandığını anlayarak gelecekteki projelerimiz için daha iyi kararlar almak.</li>
+                </ul>
 
-            <h2>3. Bilgilerin Paylaşımı</h2>
-            <p>Kişisel bilgilerinizi asla satmayız. Ancak, anonimleştirilmiş verileri, hizmetlerimizi yürütebilmek için güvendiğimiz üçüncü taraf ortaklarla (analitik ve reklam sağlayıcıları gibi) paylaşabiliriz.</p>
+                <h2>3. Bilgilerin Paylaşımı</h2>
+                <p>Kişisel bilgilerinizi asla satmayız. Ancak, anonimleştirilmiş verileri, hizmetlerimizi yürütebilmek için güvendiğimiz üçüncü taraf ortaklarla (analitik ve reklam sağlayıcıları gibi) paylaşabiliriz.</p>
 
-            <h2>4. Çocukların Gizliliği</h2>
-            <p>Hizmetlerimiz 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Bir ebeveyn veya vasiyseniz ve çocuğunuzun bize bilgi sağladığını düşünüyorsanız, lütfen verilerin silinmesi için bizimle iletişime geçin.</p>
+                <h2>4. Çocukların Gizliliği</h2>
+                <p>Hizmetlerimiz 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Bir ebeveyn veya vasiyseniz ve çocuğunuzun bize bilgi sağladığını düşünüyorsanız, lütfen verilerin silinmesi için bizimle iletişime geçin.</p>
 
-            <h2>5. Veri Güvenliği</h2>
-            <p>Verilerinizin güvenliğini sağlamak için endüstri standardı teknik ve idari güvenlik önlemleri alıyoruz. Ancak internet üzerinden hiçbir aktarımın %100 güvenli olmadığını unutmamanızı rica ederiz.</p>
+                <h2>5. Veri Güvenliği</h2>
+                <p>Verilerinizin güvenliğini sağlamak için endüstri standardı teknik ve idari güvenlik önlemleri alıyoruz. Ancak internet üzerinden hiçbir aktarımın %100 güvenli olmadığını unutmamanızı rica ederiz.</p>
 
-            <h2>6. Bu Politikadaki Değişiklikler</h2>
-            <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Önemli bir değişiklik olduğunda, bu sayfadaki "Son Güncelleme" tarihini değiştirerek sizi bilgilendireceğiz.</p>
+                <h2>6. Bu Politikadaki Değişiklikler</h2>
+                <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Önemli bir değişiklik olduğunda, bu sayfadaki "Son Güncelleme" tarihini değiştirerek sizi bilgilendireceğiz.</p>
 
-            <h2>7. Bize Ulaşın</h2>
-            <p>Bu Gizlilik Politikası veya verilerinizle ilgili herhangi bir sorunuz varsa, lütfen bize ulaşın: <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a></p>
-        </section>
+                <h2>7. Bize Ulaşın</h2>
+                <p>Bu Gizlilik Politikası veya verilerinizle ilgili herhangi bir sorunuz varsa, lütfen bize ulaşın: <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a></p>
+            </section>
 
-        <!-- KULLANIM ŞARTLARI -->
-        <section id="kullanim-sartlari" class="card">
-            <h1>KULLANIM ŞARTLARI</h1>
-            <span class="date">Son Güncelleme: 5 Eylül 2025</span>
+            <section id="kullanim-tr" class="card">
+                <h1>KULLANIM ŞARTLARI</h1>
+                <span class="date">Son Güncelleme: 5 Eylül 2025</span>
 
-            <p>Mare Nostrum Studios tarafından oluşturulan herhangi bir yazılım veya ürün, aksi belirtilmedikçe garanti kapsamına girmez. Ürünlerimizin, hizmetlerimizin ve yazılımlarımızın kullanımından kaynaklanabilecek yasal, tıbbi veya teknik sorunlar için sorumluluk kabul etmiyoruz.</p>
-            
-            <p>Ayrıca Google'ın Kullanım Koşulları da geçerlidir.</p>
-            
-            <p>Ürünlerimizi ve hizmetlerimizi kullanmak için bu koşulları kabul etmek, Gizlilik Politikamızı incelediğinizi ve kabul ettiğiniz anlamı taşır. Verilerinizi nasıl işlediğimiz ve bilgileri nasıl topladığımız hakkında daha fazla bilgi için lütfen <a href="#gizlilik">Gizlilik Politikası</a> bölümünü kontrol edin.</p>
+                <p>Mare Nostrum Studios tarafından oluşturulan herhangi bir yazılım veya ürün, aksi belirtilmedikçe garanti kapsamına girmez. Ürünlerimizin, hizmetlerimizin ve yazılımlarımızın kullanımından kaynaklanabilecek yasal, tıbbi veya teknik sorunlar için sorumluluk kabul etmiyoruz.</p>
+                <p>Ayrıca Google ve Apple'ın Kullanım Koşulları da geçerlidir.</p>
+                <p>Ürünlerimizi ve hizmetlerimizi kullanmak için bu koşulları kabul etmek, Gizlilik Politikamızı incelediğinizi ve kabul ettiğiniz anlamı taşır.</p>
+                <p>Bu Kullanım Şartları ile ilgili bir sorunuz varsa, lütfen bize ulaşın: <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a></p>
+            </section>
+        </div>
 
-            <p>Bu Kullanım Şartları ile ilgili bir sorunuz varsa, lütfen bize ulaşın: <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a></p>
-        </section>
+        <!-- ENGLISH CONTENT -->
+        <div id="content-en" class="lang-content">
+            <section id="gizlilik-en" class="card">
+                <h1>PRIVACY POLICY</h1>
+                <span class="date">Last Updated: September 5, 2025</span>
+
+                <p>At Mare Nostrum Studios, we respect your privacy and are committed to protecting your personal data. This Privacy Policy explains what information we collect when you use our mobile games and services, why and how we use it, and what your rights are.</p>
+
+                <h2>1. Information We Collect</h2>
+                <p>When you use our services, we may collect two types of information:</p>
+
+                <p><strong>a) Technical Information Not Directly Provided by You (Automatically Collected Data):</strong><br>
+                To improve our games, we collect fully anonymized technical and usage data that does not directly identify your personal identity. These may include:</p>
+                <ul>
+                    <li><strong>Device and Usage Data:</strong> Your device model, operating system version, gameplay duration, levels reached, in-game progress, and crash reports.</li>
+                    <li><strong>Advertising Identifier:</strong> Your device's advertising identifier (IDFA / GAID). This helps us serve you more relevant advertisements upon your consent.</li>
+                </ul>
+
+                <p><strong>b) Information You Provide Directly to Us:</strong><br>
+                When you contact us at <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a>, we may store your email address and any additional information you provide to assist you.</p>
+
+                <h2>2. How and Why We Use Information</h2>
+                <p>We use the collected information for the following purposes:</p>
+                <ul>
+                    <li><strong>To Provide and Improve Our Services:</strong> To fix bugs in our games, ensure game balance, and enhance the player experience.</li>
+                    <li><strong>To Provide Support:</strong> To respond to your inquiries and support requests.</li>
+                    <li><strong>For Analytics:</strong> To understand how players interact with our games and make better decisions for future projects.</li>
+                </ul>
+
+                <h2>3. Sharing of Information</h2>
+                <p>We never sell your personal information. However, we may share anonymized data with trusted third-party partners (such as analytics and advertising providers) to operate our services.</p>
+
+                <h2>4. Children's Privacy</h2>
+                <p>Our services are not directed to children under 13, and we do not knowingly collect personal data from them. If you are a parent or guardian and believe your child has provided us with information, please contact us for its deletion.</p>
+
+                <h2>5. Data Security</h2>
+                <p>We implement industry-standard technical and administrative security measures to protect your data. However, please remember that no transmission over the internet is 100% secure.</p>
+
+                <h2>6. Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. When significant changes occur, we will notify you by updating the "Last Updated" date on this page.</p>
+
+                <h2>7. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy or your data, please contact us at: <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a></p>
+            </section>
+
+            <section id="kullanim-en" class="card">
+                <h1>TERMS OF USE</h1>
+                <span class="date">Last Updated: September 5, 2025</span>
+
+                <p>Any software or product created by Mare Nostrum Studios is provided without warranty unless explicitly stated otherwise. We assume no liability for legal, medical, or technical issues that may arise from the use of our products, services, or software.</p>
+                <p>Additionally, Google's and Apple's Terms of Service apply.</p>
+                <p>Accepting these terms to use our products and services signifies that you have reviewed and agreed to our Privacy Policy.</p>
+                <p>If you have any questions regarding these Terms of Use, please contact us at: <a href="mailto:contact@marenostrumstudios.com">contact@marenostrumstudios.com</a></p>
+            </section>
+        </div>
 
     </div>
 
     <footer>
-        <p>Copyright &copy; 2026 Mare Nostrum Studios. Tüm hakları saklıdır.</p>
+        <p>Copyright &copy; 2026 Mare Nostrum Studios. All rights reserved.</p>
     </footer>
+
+    <script>
+        function setLang(lang, event) {
+            document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+            
+            document.getElementById('content-' + lang).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
 
 </body>
 </html>
